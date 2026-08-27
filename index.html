@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Know Before Yes is a static WebMCP educational planning aid with a bundled fictional scenario and optional structured general-category state." />
+    <title>Know Before Yes — Build Before You Buy</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Know Before Yes home">
+        <span class="brand-mark" aria-hidden="true">K</span>
+        <span>Know Before Yes <small>educational planning aid</small></span>
+      </a>
+      <div class="header-actions">
+        <span class="local-badge">Free educational preflight · no account</span>
+        <button class="button button-quiet" id="resetButton" type="button">Reset demo</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Website &amp; App Decision Studio</p>
+          <p class="working-tagline"><span>Positioning</span> Build Before You Buy.</p>
+          <h1>Know what a vendor offer leaves undecided.</h1>
+          <p class="hero-lede">For a nontechnical small-business owner evaluating a website or app offer: compare practical paths and approve a decision-ready draft before committing to the wrong build.</p>
+          <div class="promise-row" aria-label="Core workflow">
+            <div><span>1</span><strong>Agent analyzes</strong><small>Structured WebMCP tools</small></div>
+            <div><span>2</span><strong>Human decides</strong><small>Visible approval boundary</small></div>
+            <div><span>3</span><strong>App exports</strong><small>Only what was approved</small></div>
+          </div>
+        </div>
+        <aside class="proof-card" aria-labelledby="proofTitle">
+          <div class="proof-heading">
+            <div>
+              <p class="eyebrow">Conditional capability status</p>
+              <h2 id="proofTitle">Seven-tool inventory</h2>
+            </div>
+            <span id="webmcpMode" class="status-pill waiting">Checking…</span>
+          </div>
+          <p id="webmcpExplanation" class="muted">The page is checking for the browser's native WebMCP model context.</p>
+          <div id="toolCallProof" class="tool-call-proof" aria-live="polite">
+            <span>Capability event</span>
+            <code>No tool invoked yet</code>
+            <strong>Waiting for the first structured call</strong>
+          </div>
+          <ol id="toolRegistry" class="tool-registry" aria-live="polite"></ol>
+          <p class="proof-note">The definitions are real and conditionally registered. Per-tool badges distinguish local rehearsal calls from any later native agent calls.</p>
+        </aside>
+      </section>
+
+      <section class="synthetic-banner" aria-label="Scenario data notice">
+        <strong>Bundled fictional default</strong>
+        <span>The judge path uses only the bundled fictional offer. The optional structured lane accepts general categories only—never personal, confidential, customer, credential, payment, exact vendor, or production data. The app has no backend or persistence; browser/agent processing remains subject to its provider, and downloads begin only when you choose Download.</span>
+      </section>
+
+      <section class="scenario-switcher" aria-labelledby="scenarioSwitcherTitle">
+        <div class="scenario-switcher-heading">
+          <div>
+            <p class="eyebrow">Optional secondary lane</p>
+            <h2 id="scenarioSwitcherTitle">Keep the fictional demo, or use general categories.</h2>
+            <p>The bundled Northstar scenario remains the default and the 86-second target path. No agent or URL can select or populate the structured lane.</p>
+          </div>
+          <button class="button button-secondary" id="showStructuredScenarioButton" type="button" aria-expanded="false" aria-controls="structuredScenarioPanel">Use a structured scenario</button>
+        </div>
+        <div id="structuredScenarioPanel" class="structured-scenario-panel" hidden>
+          <div class="privacy-notice">
+            <strong>Structured scenario privacy notice</strong>
+            <p>Use only general business scenario categories. Do not enter personal data, customer information, confidential or regulated information, credentials, payment details, private code, production data, documents, URLs, or exact vendor terms. Your selections are kept in this browser tab for the current session and are cleared on initial startup, whenever the page is shown or restored—including from the back-forward cache—and when you reset, reload, or close the tab. Know Before Yes does not send scenario content to an SHG application server or save it in an SHG account. If you use WebMCP or an AI-enabled browser, the browser or AI provider may process the structured selections and tool results under its own terms and privacy settings. Ordinary hosting systems may process connection metadata such as IP address, timestamp, requested path, and user-agent. Downloads are created only when you choose Download and may remain on your device until you delete them.</p>
+          </div>
+          <label class="acknowledgment-control">
+            <input id="structuredScenarioAcknowledgment" type="checkbox" />
+            <span>I will enter only general, nonidentifying business scenario categories. I will not enter personal data, customer information, confidential or regulated information, credentials, payment details, private code, production data, documents, URLs, or exact vendor terms. I understand that if I use WebMCP or an AI-enabled browser, that browser or AI provider may process the structured selections and tool results under its own terms and privacy settings.</span>
+          </label>
+          <div class="scenario-fields" aria-label="Closed-category scenario controls">
+            <label>Project surface<select name="project_surface"><option value="">Choose one…</option><option value="website">Website</option><option value="mobile_app">Mobile app</option><option value="website_and_app">Website and app</option><option value="undecided">Undecided</option></select></label>
+            <label>Primary goal<select name="primary_goal"><option value="">Choose one…</option><option value="inform">Inform</option><option value="lead_generation">Lead generation</option><option value="booking">Booking</option><option value="commerce">Commerce</option><option value="customer_portal">Customer portal</option><option value="internal_workflow">Internal workflow</option><option value="undecided">Undecided</option></select></label>
+            <label>Upfront budget band<select name="upfront_budget_band"><option value="">Choose one…</option><option value="not_stated">Not stated</option><option value="under_5k">Under $5k</option><option value="5k_to_15k">$5k–$15k</option><option value="15k_to_30k">$15k–$30k</option><option value="over_30k">Over $30k</option></select></label>
+            <label>Recurring cost band<select name="recurring_cost_band"><option value="">Choose one…</option><option value="not_stated">Not stated</option><option value="none">None</option><option value="under_250_month">Under $250/month</option><option value="250_to_1000_month">$250–$1,000/month</option><option value="over_1000_month">Over $1,000/month</option></select></label>
+            <label>Timeline band<select name="timeline_band"><option value="">Choose one…</option><option value="not_stated">Not stated</option><option value="under_8_weeks">Under 8 weeks</option><option value="8_to_16_weeks">8–16 weeks</option><option value="over_16_weeks">Over 16 weeks</option></select></label>
+            <label>App job state<select name="app_job_state"><option value="">Choose one…</option><option value="distinct_job_stated">Distinct job stated</option><option value="unclear">Unclear</option><option value="not_stated">Not stated</option><option value="not_applicable">Not applicable</option></select></label>
+          </div>
+          <div class="scenario-choice-groups">
+            <fieldset>
+              <legend>Deliverable classes <small>Choose up to 8</small></legend>
+              <div class="choice-grid">
+                <label><input type="checkbox" name="deliverable_classes" value="marketing_website" /> Marketing website</label>
+                <label><input type="checkbox" name="deliverable_classes" value="customer_account_area" /> Customer account area</label>
+                <label><input type="checkbox" name="deliverable_classes" value="ios_app" /> iOS app</label>
+                <label><input type="checkbox" name="deliverable_classes" value="android_app" /> Android app</label>
+                <label><input type="checkbox" name="deliverable_classes" value="analytics_dashboard" /> Analytics dashboard</label>
+                <label><input type="checkbox" name="deliverable_classes" value="content_migration" /> Content migration</label>
+                <label><input type="checkbox" name="deliverable_classes" value="maintenance_support" /> Maintenance support</label>
+                <label><input type="checkbox" name="deliverable_classes" value="unspecified_other" /> Unspecified other</label>
+              </div>
+            </fieldset>
+          </div>
+          <fieldset class="terms-signals">
+            <legend>Terms signals <small>Choose stated, missing, or unclear for every item</small></legend>
+            <div class="scenario-fields">
+              <label>Source-code ownership<select name="source_code_ownership"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+              <label>Design-file ownership<select name="design_file_ownership"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+              <label>Domain ownership<select name="domain_ownership"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+              <label>Store-account ownership<select name="store_account_ownership"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+              <label>Data scope<select name="data_scope"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+              <label>Success metric<select name="success_metric"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+              <label>Support exit<select name="support_exit"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+              <label>Payment milestones<select name="payment_milestones"><option value="">Choose one…</option><option value="stated">Stated</option><option value="missing">Missing</option><option value="unclear">Unclear</option></select></label>
+            </div>
+          </fieldset>
+          <div class="scenario-activation-row">
+            <button class="button button-primary" id="activateStructuredScenarioButton" type="button">Activate structured scenario</button>
+            <p id="structuredScenarioStatus" role="status" aria-live="polite">Nothing entered or activated.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="studio-layout">
+        <aside class="journey-panel" aria-labelledby="journeyTitle">
+          <p class="eyebrow">86-second target path</p>
+          <h2 id="journeyTitle">One complete decision journey</h2>
+          <ol class="journey-list">
+            <li data-step="offer"><span>01</span><div><strong>Read the offer</strong><small>Exact bundled facts</small></div></li>
+            <li data-step="gaps"><span>02</span><div><strong>Find the gaps</strong><small>Missing owner decisions</small></div></li>
+            <li data-step="paths"><span>03</span><div><strong>Compare paths</strong><small>Plain-language tradeoffs</small></div></li>
+            <li data-step="stage"><span>04</span><div><strong>Stage a revision</strong><small>Approved state stays unchanged</small></div></li>
+            <li data-step="gate"><span>05</span><div><strong>Prove both denials</strong><small>Commit + export rejected</small></div></li>
+            <li data-step="export"><span>06</span><div><strong>Approve, status, export</strong><small>Exact revision match</small></div></li>
+          </ol>
+          <div class="boundary-copy">
+            <span class="boundary-icon" aria-hidden="true">↳</span>
+            <p><strong>In-session planning only.</strong> The agent compares and stages either bundled fictional state or human-activated structured general-category state. It never selects or hires vendors, purchases or pays, guarantees outcomes, or writes to external systems.</p>
+          </div>
+        </aside>
+
+        <div class="workspace">
+          <section class="panel offer-panel" aria-labelledby="offerTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow" id="offerInputLabel">Bundled fictional input</p>
+                <h2 id="offerTitle">Growth Launch Website + App Package</h2>
+              </div>
+              <span class="status-pill synthetic" id="offerTypeBadge">Fictional offer</span>
+            </div>
+            <p class="offer-promise" id="offerPromise">“Launch a modern website and companion mobile presence that turns more visitors into loyal customers.”</p>
+            <div class="offer-metrics">
+              <div><span>Upfront</span><strong id="offerUpfront">$18,500</strong></div>
+              <div><span>Monthly</span><strong id="offerRecurring">$750</strong></div>
+              <div><span>Timeline</span><strong id="offerTimeline">12–16 weeks</strong></div>
+            </div>
+            <details>
+              <summary>What the offer appears to include</summary>
+              <ul id="offerDeliverables">
+                <li>Responsive five-page website</li>
+                <li>Customer account area</li>
+                <li>iOS and Android companion app</li>
+                <li>Analytics dashboard and three months of support</li>
+              </ul>
+            </details>
+            <button class="button button-primary tool-action" data-tool="inspect_vendor_offer" type="button">Ask agent to inspect offer</button>
+          </section>
+
+          <section class="panel results-panel" id="analysisPanel" aria-labelledby="analysisTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Read-only analysis</p>
+                <h2 id="analysisTitle">What the price does not decide</h2>
+              </div>
+              <span class="status-pill safe">No state change</span>
+            </div>
+            <div id="analysisOutput" class="empty-state">
+              <span aria-hidden="true">⌁</span>
+              <p>Run the offer inspection. Structured cost signals and clarity risks will appear here.</p>
+            </div>
+            <button class="button button-secondary tool-action" data-tool="find_missing_decisions" type="button">Find missing decisions</button>
+            <div id="decisionOutput" class="decision-output"></div>
+          </section>
+
+          <section class="panel comparison-panel" aria-labelledby="comparisonTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Decision paths</p>
+                <h2 id="comparisonTitle">Compare before you commit</h2>
+              </div>
+              <span class="status-pill neutral">3 named paths</span>
+            </div>
+            <p class="muted">The app shows scenario fit and tradeoffs. It does not recommend or choose a vendor, purchase anything, or guarantee savings or growth.</p>
+            <button class="button button-secondary tool-action" data-tool="compare_solution_paths" type="button">Compare solution paths</button>
+            <div id="comparisonOutput" class="comparison-output">
+              <div class="path-grid">
+                <div class="path-placeholder">Website first</div>
+                <div class="path-placeholder featured">Staged website → app</div>
+                <div class="path-placeholder">Combined launch</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel blueprint-panel" aria-labelledby="blueprintTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Shared decision state</p>
+                <h2 id="blueprintTitle">Draft planning control room</h2>
+              </div>
+              <span id="blueprintStatus" class="status-pill neutral">Baseline</span>
+            </div>
+            <div class="state-columns">
+              <div class="state-card">
+                <span class="state-label">Approved draft</span>
+                <h3 id="approvedPath">No platform path approved</h3>
+                <p id="approvedSummary">The starting brief stays untouched while the agent prepares a proposal.</p>
+              </div>
+              <div class="state-arrow" aria-hidden="true">→</div>
+              <div class="state-card staged-card">
+                <span class="state-label">Staged revision</span>
+                <h3 id="stagedPath">Nothing staged</h3>
+                <p id="stagedSummary">A proposed change will appear here without altering approved state.</p>
+              </div>
+            </div>
+            <div class="blueprint-actions">
+              <button class="button button-primary tool-action" data-tool="stage_blueprint_revision" type="button">Stage default fictional-scenario path</button>
+              <button class="button button-danger tool-action" data-tool="commit_approved_blueprint" id="commitButton" type="button" disabled>Ask agent to commit</button>
+            </div>
+            <div id="gateMessage" class="gate-message waiting" role="status" aria-live="polite">
+              <strong>Approval gate is armed.</strong>
+              <span>Stage a revision, then prove that the agent cannot commit it alone.</span>
+            </div>
+          </section>
+
+          <section class="approval-panel" aria-labelledby="approvalTitle">
+            <div class="approval-copy">
+              <p class="eyebrow">Human authority boundary</p>
+              <h2 id="approvalTitle">The agent prepares. This visible action approves.</h2>
+              <p>This session-local control records approval for the exact staged revision. It is a workflow gate, not authentication or an external security boundary; staging anything new invalidates it.</p>
+              <div id="approvalRevision" class="revision-chip">No revision awaiting approval</div>
+              <div id="approvalStatusProof" class="approval-status-proof waiting">Invoke get_approval_status after the visible approval to prove the exact revision is ready.</div>
+            </div>
+            <div class="approval-actions">
+              <button class="approval-button" id="approveButton" type="button" disabled>
+                <span class="approval-lock" aria-hidden="true">✓</span>
+                <span><strong>Approve exact revision</strong><small>Visible owner action</small></span>
+              </button>
+              <button class="button button-secondary tool-action" data-tool="get_approval_status" id="approvalStatusButton" type="button" disabled>Invoke get_approval_status</button>
+            </div>
+          </section>
+
+          <section class="panel export-panel" aria-labelledby="exportTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Authorized result</p>
+                <h2 id="exportTitle">Decision-ready draft</h2>
+              </div>
+              <span id="exportStatus" class="status-pill waiting">Approval required</span>
+            </div>
+            <p class="muted">The draft export contains the approved path, phases, boundaries, unresolved decisions, safeguards, and acceptance checks for independent review.</p>
+            <div class="blueprint-actions">
+              <button class="button button-primary tool-action" data-tool="export_build_blueprint" id="exportButton" type="button" disabled>Attempt draft export</button>
+              <button class="button button-quiet" id="downloadButton" type="button" disabled>Download Markdown</button>
+            </div>
+            <label class="download-warning"><input id="downloadPersistenceAcknowledgment" type="checkbox" /> I understand that a downloaded draft planning blueprint may remain on this device until I delete it.</label>
+            <div id="exportSummary" class="export-summary waiting"><strong>No export requested</strong><span>Stage the fictional default path first.</span></div>
+            <details class="export-details">
+              <summary>Inspect the full draft export or rejection</summary>
+              <pre id="exportPreview" class="export-preview" tabindex="0">No approved draft yet.</pre>
+            </details>
+          </section>
+
+          <section class="panel trail-panel" aria-labelledby="trailTitle">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Judge-visible reliability</p>
+                <h2 id="trailTitle">Decision event trail</h2>
+              </div>
+              <span class="status-pill neutral">Session only</span>
+            </div>
+            <ol id="eventTrail" class="event-trail">
+              <li class="empty-event">No state-changing event yet.</li>
+            </ol>
+          </section>
+
+          <details class="use-boundaries" id="terms">
+            <summary>Educational-use and authority boundaries</summary>
+            <p>Know Before Yes is a free educational planning aid. It does not select or rank a vendor; negotiate, purchase, authorize payment, sign, or accept a contract; make an external-system change; or provide legal, financial, accounting, security, procurement, or other professional advice. Its output is a draft planning blueprint based on a fictional scenario or the general categories you select. SHG does not guarantee completeness, accuracy, compatibility, availability, approval, timing, security, savings, revenue, growth, or any other outcome. You remain responsible for your decisions, source materials, independent review, and professional advice when appropriate. Use only information you have the right and authority to use, and do not enter prohibited or third-party confidential data. Human approval inside the tool is an in-session workflow control; it is not identity verification, legal authorization, a signature, consent for another person, or acceptance of any external terms.</p>
+          </details>
+
+          <details class="use-boundaries" id="privacy">
+            <summary>Privacy and hosting</summary>
+            <p><strong>Know Before Yes.</strong> Know Before Yes offers a bundled fictional scenario and an optional fixed-field scenario. The optional fields accept only general, nonidentifying categories and are processed in the current browser session. SHG does not provide an application account or application backend for scenario content and does not intentionally store that content after the session. The tool does not use scenario-content analytics, advertising, or tracking. If you invoke WebMCP features or use an AI-enabled browser, the browser or AI provider may process the structured selections and tool results under that provider's terms, settings, and privacy practices. Our hosting and security providers may process ordinary connection metadata needed to deliver and protect the public page, such as IP address, timestamp, requested path, user-agent, routing, and security-event information. The public page is delivered as static assets through Cloudflare Pages. Cloudflare may process IP addresses, request paths, routing and system-configuration data, traffic and security-event data, and service or network metrics to deliver, secure, and operate the page. For covered personal data under Cloudflare's Data Processing Addendum, SHG is the controller and Cloudflare is the processor; Cloudflare may use its listed group affiliates and Developer Platform subprocessors, currently Google LLC and Oracle America, Inc., in the listed global locations subject to its contractual transfer safeguards. Cloudflare documents that customer HTTP request logs are not retained for Logpull by default and that Logpull is unavailable on the Free plan, but Cloudflare may retain provider Network Data and administrative records under its terms and contract-based retention criteria. SHG does not enable Web Analytics, Pages Functions, plugins, bindings, Logpush, Logpull, customer request-log retention, or a scenario-content endpoint for Know Before Yes. Cloudflare's static cache may keep superseded assets at a data center for up to one week after a deployment change. A blueprint download is created only at your request and remains under your control on your device. Resetting, reloading, or closing the page clears the tool's in-session state; it does not delete a file you already downloaded or information independently processed by your browser, AI provider, or hosting provider.</p>
+          </details>
+
+          <details class="use-boundaries" id="support">
+            <summary>Support</summary>
+            <p>For general product support, visit <a href="https://sykesholdinggroup.com/tools/know-before-yes/support/">Know Before Yes Support</a> or email <a href="mailto:knowbeforeyes-support@sykesholdinggroup.com">knowbeforeyes-support@sykesholdinggroup.com</a>. Do not send scenario content, confidential information, credentials, customer data, private code, or a downloaded blueprint with your support request.</p>
+            <p>Support is state-free. Know Before Yes never prefills, attaches, or transmits the current scenario, a blueprint, or any other tool state to either support destination.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Know Before Yes · free educational planning aid</strong>
+      <span>“Build Before You Buy.” positioning · bundled fictional or structured general-category state · no application backend or persistence</span>
+      <span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#support">Support</a> · <a href="./LICENSE">Apache-2.0</a> · <a href="https://github.com/miksyx-centax/know-before-yes">Source</a></span>
+    </footer>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
